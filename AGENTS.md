@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep shared navigation and footer in the root shell, with one content route per public page, so navigation and page metadata remain consistent.
+- Store reusable recruitment copy and page metadata helpers in browser-safe modules to avoid repeating content across routes.
+- Keep enquiry and registration forms in explicit non-persistent demo mode until a real submission service is configured, so no submission is falsely claimed.

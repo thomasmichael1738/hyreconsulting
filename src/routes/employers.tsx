@@ -1,0 +1,6 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { Closing, Eyebrow, Method, PageIntro, Services } from "@/components/site/sections";
+import { EnquiryForm } from "@/components/site/enquiry-form";
+import { pageHead } from "@/lib/site-content";
+export const Route = createFileRoute('/employers')({ head: () => pageHead('For Employers', 'Executive search, talent acquisition and AI-assisted recruitment for ambitious businesses. Find your next exceptional hire with hyre.'), component: Employers });
+function Employers() { return <><PageIntro label="FOR EMPLOYERS" title="Your ambition." emphasis="The right people." copy="Exceptional teams don’t happen by chance. We help you find the leaders, specialists and professionals who can move your business forward." /><Services /><Method /><section className="section-wrap form-section"><div><Eyebrow>LET’S BUILD WHAT’S NEXT</Eyebrow><h2>Tell us about<br /><em>your next hire.</em></h2><p>Share your hiring priorities, the role you have in mind and what makes your organisation different.</p></div><EnquiryForm kind="employer" /></section><Closing /></>; }
